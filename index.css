@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+
+
+
+
+
+
+.Nav-items {
+    display: flex;
+}
+
+.Nav-UL {
+    display: flex;
+    list-style-type: none;
+}
+
+.Nav-UL li {
+    margin: 10px 20px;
+
+}
+
+.resCard {
+    width: 200px;
+    padding: 2px;
+    font-size: 10px;
+    background: #f0f0f0;
+    padding: 10px;
+    word-break: break-all;
+    margin: 10px;
+
+
+}
+
+.resCard:hover {
+    cursor: pointer;
+    border: 1px solid black;
+}
+
+.Card-Image img {
+    width: 100%;
+}
+
+.Card-Image {
+    width: 100%;
+    height: 65%;
+}
+
+
+.Card-Container {
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+}
+
+.Body-Container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.shimmerCard {
+    width: 200px;
+    height: 400px;
+    background: #f0f0f0;
+    margin: 10px;
+}
+
+.shimmerContainer {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.input {
+    width: 60%;
+    margin: 10px;
+
+
+}
+
+.Search {
+    width: 30%;
+}
+
+.restoMenu img {
+    width: 400px;
+    height: 400px;
+}
